@@ -1,0 +1,1 @@
+confluent-kafka[avro,json]>=2.8,<3

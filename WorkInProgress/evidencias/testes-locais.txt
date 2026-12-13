@@ -1,0 +1,11 @@
+test_boundary (test_velocity.TestVelocity.test_boundary) ... ok
+test_cards (test_velocity.TestVelocity.test_cards) ... ok
+test_duplicate (test_velocity.TestVelocity.test_duplicate) ... ok
+test_outside (test_velocity.TestVelocity.test_outside) ... ok
+test_positive (test_velocity.TestVelocity.test_positive) ... ok
+test_updates (test_velocity.TestVelocity.test_updates) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.000s
+
+OK

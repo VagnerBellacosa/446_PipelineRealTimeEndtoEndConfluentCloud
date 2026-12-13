@@ -1,0 +1,30 @@
+{
+  "type": "record",
+  "name": "Payment",
+  "namespace": "com.bootcamp.payments",
+  "fields": [
+    {
+      "name": "transaction_id",
+      "type": "long"
+    },
+    {
+      "name": "card_id",
+      "type": "string",
+      "doc": "Token sintetico; classificar PCI em governanca"
+    },
+    {
+      "name": "amount",
+      "type": {
+        "type": "bytes",
+        "logicalType": "decimal",
+        "precision": 15,
+        "scale": 2
+      }
+    },
+    {
+      "name": "channel",
+      "type": "string",
+      "default": "UNKNOWN"
+    }
+  ]
+}
